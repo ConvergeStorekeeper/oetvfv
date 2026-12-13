@@ -1,0 +1,52 @@
+{
+  "name": "xray-terminal",
+  "version": "0.1.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test --import tsx \"test/*.test.mjs\"",
+    "typecheck": "tsc",
+    "cli": "tsx bin/xray.mjs",
+    "render:readme": "tsx scripts/render-readme.mjs",
+    "render:banner": "tsx scripts/render-banner.mjs && python3 scripts/render-banner-gif.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crptAtlas/xray-terminal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/crptAtlas/xray-terminal/issues"
+  },
+  "homepage": "https://github.com/crptAtlas/xray-terminal#readme",
+  "description": "Holder PnL terminal for Pons V2 tokens on Robinhood Chain. Read-only.",
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.9",
+    "better-sqlite3": "^13.0.3",
+    "commander": "^15.0.0",
+    "next": "^16.3.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "viem": "^2.56.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2"
+  },
+  "bin": {
+    "xray": "bin/xray.mjs"
+  }
+}
